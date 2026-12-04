@@ -1,167 +1,103 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Keerthana J | AI & ML Engineer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-        }
-
-        nav {
-            background: #ffffff;
-            padding: 15px 0;
-            text-align: center;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-
-        nav a {
-            color: #1f3c88;
-            text-decoration: none;
-            margin: 0 20px;
-            font-weight: 600;
-        }
-
-        header {
-            text-align: center;
-            padding: 80px 20px;
-            background: linear-gradient(135deg, #e3f2fd, #ffffff);
-        }
-
-        header h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-            color: #1f3c88;
-        }
-
-        header p {
-            font-size: 18px;
-            color: #555;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 25px;
-            background: #1f3c88;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            margin-top: 20px;
-        }
-
-        section {
-            padding: 60px 20px;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        h2 {
-            text-align: center;
-            margin-bottom: 40px;
-            color: #1f3c88;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: #ffffff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-        }
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #1f3c88;
-            color: white;
-            margin-top: 40px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keerthana J – Portfolio</title>
+<style>
+:root{--bg:#f7f9fc;--surface:#fff;--text:#1b2433;--muted:#5b6678;--accent:#14375f;--accent2:#2f6fb3;--line:#dde3ec;--chip:#e8eef7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e141d;--surface:#161e2b;--text:#e6ebf3;--muted:#9aa6b8;--accent:#8db9ec;--accent2:#6fa3dc;--line:#263245;--chip:#1e2a3c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e141d;--surface:#161e2b;--text:#e6ebf3;--muted:#9aa6b8;--accent:#8db9ec;--accent2:#6fa3dc;--line:#263245;--chip:#1e2a3c}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 20px;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;font-size:14px}
+nav b{color:var(--accent);margin-right:auto}
+nav a{color:var(--muted)}
+main{max-width:920px;margin:0 auto;padding:0 20px 60px}
+.hero{padding:64px 0 36px}
+.hero small{color:var(--accent2);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,7vw,56px);line-height:1.1;margin:8px 0;color:var(--accent)}
+.hero p{max-width:640px;color:var(--muted);font-size:17px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);font-weight:600;font-size:14px}
+.btn.p{background:var(--accent);color:var(--bg)}.btn:hover{text-decoration:none;opacity:.88}
+section{padding-top:44px}
+h2{font-size:22px;color:var(--accent);margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px}
+.card h3{margin:0 0 2px;font-size:17px}
+.meta{color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.card ul{margin:10px 0 0;padding-left:20px}.card li{margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{background:var(--chip);color:var(--accent);font-size:12.5px;padding:3px 10px;border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.grid .card{margin:0}.grid h3{font-size:15px;color:var(--accent)}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+.stat b{display:block;font-size:20px;color:var(--accent)}.stat span{font-size:13px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px))}
+</style>
 </head>
 <body>
-
-<nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-</nav>
-
-<header>
-    <h1>Keerthana J</h1>
-    <p>AI & Machine Learning Engineer | Data Analytics Enthusiast</p>
-    <a href="#" class="btn">Download Resume</a>
+<nav><b>KJ</b><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+<main>
+<header class="hero">
+<small>Analyst Trainee | Software Development</small>
+<h1>Keerthana J</h1>
+<p>Final-year B.Tech student in Artificial Intelligence and Machine Learning with a strong foundation in Java, SQL, programming fundamentals, and database management.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="stats"><div class="stat"><b>8.60/10</b><span>CGPA</span></div><div class="stat"><b>2</b><span>Internships</span></div><div class="stat"><b>2</b><span>Projects</span></div><div class="stat"><b>4</b><span>Certifications</span></div></div>
 </header>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p style="text-align:center; max-width:700px; margin:auto;">
-        AI & ML undergraduate with strong foundation in Python, supervised learning, and data analytics.
-        Passionate about building intelligent systems and solving real-world problems using data-driven approaches.
-    </p>
+<section id="about"><h2>About</h2>
+<div class="card"><p style="margin:0">Familiar with software development, application development, object-oriented programming, and data analysis. Hands-on experience through academic projects and internships involving problem-solving, data preprocessing, machine learning, and web development. Interested in applying structured methodologies, supporting process improvement initiatives, maintaining quality standards, and contributing to technology solutions.</p></div>
+<div class="card"><h3>Panimalar Engineering College, Chennai</h3><div class="meta"><span>B.Tech – Artificial Intelligence and Machine Learning</span><span>2023 – 2027 · CGPA 8.60/10</span></div></div>
+<div class="card"><h3>Jacob Matric Higher Secondary School, Thiruvallur</h3><div class="meta"><span>Higher Secondary Certificate (Class XII)</span><span>2021 – 2023 · 72%</span></div></div>
 </section>
 
-<section id="projects">
-    <h2>Projects</h2>
-    <div class="grid">
-        <div class="card">
-            <h3>House Price Prediction</h3>
-            <p>Built regression model using Scikit-learn with feature engineering and model tuning.</p>
-        </div>
-        <div class="card">
-            <h3>Sales Analytics Dashboard</h3>
-            <p>Performed EDA and created visualizations to identify KPIs and trends.</p>
-        </div>
-        <div class="card">
-            <h3>AI Content Detector</h3>
-            <p>Designed ML-based system to detect AI-generated content with preprocessing pipeline.</p>
-        </div>
-    </div>
+<section id="skills"><h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span></div></div>
+<div class="card"><h3>Database</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Joins</span><span class="chip">Subqueries</span><span class="chip">Aggregate Functions</span><span class="chip">GROUP BY</span><span class="chip">HAVING</span></div></div>
+<div class="card"><h3>Data &amp; AI</h3><div class="chips"><span class="chip">Data Analysis</span><span class="chip">Data Preprocessing</span><span class="chip">Feature Engineering</span><span class="chip">Machine Learning</span><span class="chip">RAG</span></div></div>
+<div class="card"><h3>Software Development</h3><div class="chips"><span class="chip">Application Development</span><span class="chip">Debugging</span><span class="chip">Software Testing (Basic)</span><span class="chip">Code Analysis</span><span class="chip">Technical Documentation</span></div></div>
+<div class="card"><h3>Tools &amp; Technologies</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">LangChain</span><span class="chip">ChromaDB</span><span class="chip">Streamlit</span></div></div>
+<div class="card"><h3>Core &amp; Office</h3><div class="chips"><span class="chip">Object-Oriented Programming</span><span class="chip">Data Structures</span><span class="chip">Logical Reasoning</span><span class="chip">Analytical Thinking</span><span class="chip">Problem-Solving</span><span class="chip">Microsoft Excel</span><span class="chip">Microsoft Word</span><span class="chip">Microsoft PowerPoint</span></div></div>
+</div>
+<div class="card" style="margin-top:14px"><h3>Soft Skills</h3><div class="chips"><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Collaboration</span><span class="chip">Task Prioritization</span><span class="chip">Adaptability</span><span class="chip">Time Management</span><span class="chip">Professionalism</span><span class="chip">Presentation Skills</span></div></div>
 </section>
 
-<section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="grid">
-        <div class="card">
-            <h3>Programming</h3>
-            <p>Python, Java</p>
-        </div>
-        <div class="card">
-            <h3>ML & Data</h3>
-            <p>Regression, Classification, Pandas, NumPy</p>
-        </div>
-        <div class="card">
-            <h3>Web & Tools</h3>
-            <p>HTML, CSS, Git, GitHub</p>
-        </div>
-    </div>
+<section id="projects"><h2>Projects</h2>
+<div class="card"><h3>CampusGPT – AI-Powered College Assistant</h3>
+<div class="chips" style="margin:6px 0 0"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">ChromaDB</span><span class="chip">Gemini API</span><span class="chip">Streamlit</span></div>
+<ul><li>Developed an AI-powered college assistant using Retrieval-Augmented Generation (RAG) to provide context-aware responses from academic documents, including notes and question papers.</li><li>Implemented document processing, semantic search, embeddings, and vector database retrieval using ChromaDB to improve information discovery through an interactive Streamlit application.</li></ul></div>
+<div class="card"><h3>Drug Analysis Using Machine Learning</h3>
+<div class="chips" style="margin:6px 0 0"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span></div>
+<ul><li>Conducted exploratory data analysis on healthcare datasets to identify patterns, understand data distributions, and derive insights.</li><li>Performed data cleaning, preprocessing, and feature engineering, applying machine learning techniques to develop and evaluate predictive models.</li></ul></div>
 </section>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <p style="text-align:center;">
-        📧 keerthanajayavel5@gmail.com <br><br>
-        🔗 github.com/keerthuaiml <br><br>
-        🔗 linkedin.com/in/keerthana-jayavel
-    </p>
+<section id="experience"><h2>Internship Experience</h2>
+<div class="card"><h3>Machine Learning Intern – RETECH</h3><div class="meta"><span>Chennai, Tamil Nadu, India</span><span>June 2024 – July 2024</span></div>
+<ul><li>Executed Python-based machine learning workflows involving data preprocessing, exploratory data analysis, feature engineering, model development, and performance evaluation.</li><li>Analyzed datasets to identify patterns, prepare relevant features, and support predictive model development.</li></ul></div>
+<div class="card"><h3>Front-End Development Intern – Eagle-HiTech</h3><div class="meta"><span>Chennai, Tamil Nadu, India</span><span>December 2024</span></div>
+<ul><li>Developed responsive web pages using HTML and CSS, implementing structured layouts, reusable UI components, and consistent page designs.</li><li>Supported front-end testing and improved cross-browser compatibility.</li></ul></div>
 </section>
 
-<footer>
-    © 2026 Keerthana J | AI & ML Portfolio
-</footer>
+<section id="certs"><h2>Certifications</h2>
+<div class="grid">
+<div class="card"><h3>Google Cloud Digital Leader</h3></div>
+<div class="card"><h3>Oracle Cloud Infrastructure Foundations Associate</h3></div>
+<div class="card"><h3>Google Generative AI</h3></div>
+<div class="card"><h3>Deloitte Data Analytics Virtual Experience – Forage</h3></div>
+</div></section>
 
+<section id="contact"><h2>Contact</h2>
+<div class="card"><p style="margin:0 0 10px">Chennai, Tamil Nadu, India</p>
+<div class="btns" style="margin:0"><a class="btn p" href="mailto:keerthanajayavel5@email.com">Email</a><a class="btn" href="tel:+919043559315">+91-9043559315</a><a class="btn" href="https://linkedin.com/in/Keerthana-jayavel">LinkedIn</a><a class="btn" href="https://github.com/keerthuaiml">GitHub</a></div></div>
+</section>
+</main>
+<footer>© Keerthana J</footer>
 </body>
 </html>
